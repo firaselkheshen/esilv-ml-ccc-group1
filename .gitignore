@@ -1,0 +1,20 @@
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets and local credentials (Skore Hub login, env files)
+.env
+.skore
+
+# IBM hackathon: Kaggle competition data is not redistributed
+ibm-hackathon/data/*.csv
+ibm-hackathon/data/*.html
