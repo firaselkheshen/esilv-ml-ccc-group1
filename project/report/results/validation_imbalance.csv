@@ -1,0 +1,4 @@
+model,fit_seconds,threshold,pr_auc,roc_auc,accuracy,precision,recall,f1,fpr,tp,fp,fn,tn,pr_auc_low,pr_auc_high,recall_low,recall_high,recall_Bruteforce,recall_Bruteforce-XML,recall_Probing
+no_weights,14.8162,0.5304,0.6644,0.9531,0.9265,0.7792,0.3309,0.4645,0.01,1708,484,3454,47956,0.652,0.6756,0.3186,0.3429,0.5601,0.9948,0.1271
+balanced_weights,18.8386,0.9331,0.6373,0.9527,0.9249,0.7701,0.314,0.4461,0.01,1621,484,3541,47956,0.6219,0.6503,0.303,0.3253,0.4751,0.9845,0.126
+undersampled,1.0772,0.9279,0.6367,0.9523,0.9253,0.7721,0.3177,0.4502,0.01,1640,484,3522,47956,0.6221,0.6492,0.307,0.3295,0.4898,0.9896,0.1266

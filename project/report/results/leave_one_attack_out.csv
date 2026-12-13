@@ -1,0 +1,7 @@
+model,left_out,recall_left_out,recall_other_attacks,fpr
+logistic,Bruteforce,0.0,0.336,0.01
+logistic,Bruteforce-XML,0.0207,0.1923,0.01
+logistic,Probing,0.0271,0.9933,0.01
+random_forest,Bruteforce,0.0,0.4666,0.01
+random_forest,Bruteforce-XML,0.0,0.477,0.01
+random_forest,Probing,0.0619,0.9994,0.01

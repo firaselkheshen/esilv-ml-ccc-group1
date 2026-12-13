@@ -1,0 +1,7 @@
+params,mean_train_score,mean_test_score,std_test_score
+"{'max_depth': 10, 'min_samples_leaf': 1}",0.8386,0.8231,0.0009
+"{'max_depth': 10, 'min_samples_leaf': 5}",0.8359,0.8227,0.001
+"{'max_depth': 20, 'min_samples_leaf': 1}",0.9587,0.825,0.0007
+"{'max_depth': 20, 'min_samples_leaf': 5}",0.9268,0.8243,0.0004
+"{'max_depth': None, 'min_samples_leaf': 1}",1.0,0.813,0.0006
+"{'max_depth': None, 'min_samples_leaf': 5}",0.9856,0.8197,0.0002

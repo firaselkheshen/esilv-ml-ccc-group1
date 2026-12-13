@@ -1,0 +1,6 @@
+category,normal,false alarm,caught attack,missed attack
+Background,14319,2,0,0
+Benign,33637,482,0,0
+Bruteforce,0,0,875,7
+Bruteforce-XML,0,0,772,0
+Probing,0,0,1233,2275

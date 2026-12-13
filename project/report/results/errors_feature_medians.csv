@@ -1,0 +1,5 @@
+,flow_duration,fwd_pkts_tot,bwd_pkts_tot
+normal,0.058303999999999995,2.0,2.0
+false alarm,0.260888,9.5,13.0
+caught attack,3.5182919999999998,14.0,13.0
+missed attack,0.2636005,10.0,13.0
